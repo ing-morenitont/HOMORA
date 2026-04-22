@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "568850868118",
+    "project_id": "homora-app-6477e",
+    "storage_bucket": "homora-app-6477e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:568850868118:android:45a3caf3d71a1172461fb7",
+        "android_client_info": {
+          "package_name": "com.vueruum.homora"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "568850868118-gb0cq6c3iuq7dcphe5hh6fn0krnp602t.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApa4uoAxg5ezh6fGXcYCTJX_F5FVTZEBU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "568850868118-gb0cq6c3iuq7dcphe5hh6fn0krnp602t.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
