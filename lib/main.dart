@@ -5,6 +5,8 @@ import 'core/theme/app_theme.dart';
 import 'core/routes/app_router.dart';
 import 'firebase_options.dart';
 
+import 'package:shared_preferences/shared_preferences.dart';
+
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
   
@@ -16,9 +18,14 @@ void main() async {
     debugPrint("Firebase error: $e");
   }
 
+  final prefs = await SharedPreferences.getInstance();
+
   runApp(
-    const ProviderScope(
-      child: HomoraApp(),
+    ProviderScope(
+      overrides: [
+        sharedPreferencesProvider.overrideWithValue(prefs),
+      ],
+      child: const HomoraApp(),
     ),
   );
 }
@@ -33,7 +40,7 @@ class HomoraApp extends ConsumerWidget {
     return MaterialApp.router(
       title: 'Homora',
       debugShowCheckedModeBanner: false,
-      theme: AppTheme.darkTheme, // Aplicamos nuestro tema oscuro premium
+      theme: AppTheme.lightTheme, // Aplicamos nuestro nuevo tema claro
       routerConfig: goRouter,
     );
   }
